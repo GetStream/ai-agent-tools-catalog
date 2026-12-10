@@ -63,6 +63,7 @@
 | [Gitlab Toolkit](https://gitlab.com/) | Tools for interacting with GitLab repositories | Free for personal projects |
 | [Gmail Toolkit](https://gmail.com/) | Email automation and management tools | Free with quota limits |
 | [Google Calendar](https://calendar.google.com/) | Calendar management tools | Free with quota limits |
+| [IMBA Wallet Agent Spend MCP](https://github.com/IMBAwallet/agent-mcp) | Open-source MIT MCP server & OpenAPI 3.0.3 API enabling AI agents to issue virtual Visa/MC cards with spend caps, Travel eSIMs (150+ countries), and 20,000+ gift cards via USDT (TRC-20/TON) | Free/Paid |
 | [Jira Toolkit](https://www.atlassian.com/software/jira) | Project management and issue tracking tools | Free with rate limits |
 | [Linear](https://linear.app/) | Project management tools | Free/Paid |
 | [Office365 Toolkit](https://www.office.com/) | Microsoft Office integration tools | Free with Office365 subscription |

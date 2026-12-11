@@ -46,6 +46,7 @@
 | [Bearly Code Interpreter](https://bearly.ai/) | Remote code execution service | Contact for pricing |
 | [DALL-E Tool](https://github.com/crewAIInc/crewAI-tools) | Tool for image generation using DALL-E | Paid |
 | [E2B Data Analysis](https://e2b.dev/) | Cloud environments for LLM code execution | Contact for pricing |
+| [Floo](https://getfloo.com/) | Isolated cloud sandbox environments for agent code execution | 7-day free trial |
 | [Python REPL](https://python.langchain.com/) | Local Python code execution environment | Free |
 | [Python Tools](https://python.org/) | Tools to write and run Python code | Free |
 | [Riza Code Interpreter](https://riza.io/) | WASM-based isolated environment for code execution | Contact for pricing |

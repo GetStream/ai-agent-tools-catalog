@@ -98,6 +98,7 @@
 |-------------|-------------|----------|
 | [Cassandra Database Toolkit](https://cassandra.apache.org/) | Tools for Apache Cassandra database operations | Free |
 | [DuckDb](https://duckdb.org/) | Tools to run SQL using DuckDb | Free |
+| [Holosol SuperRPC & FTL](https://github.com/staccDOTsol/holosol-adapters) | Multi-chain Solana and 13-EVM JSON-RPC plus 76-endpoint Solana DeFi composer MCP/x402 toolkit for AI agents | Pay-per-call via x402 USDC |
 | [MySQL Search](https://github.com/crewAIInc/crewAI-tools) | Tool for searching MySQL databases | Free |
 | [OpenBB](https://openbb.co/) | Tools to search for stock data | Free |
 | [Pandas](https://pandas.pydata.org/) | Tools to manipulate data using Pandas | Free |

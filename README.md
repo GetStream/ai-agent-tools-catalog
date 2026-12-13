@@ -64,6 +64,7 @@
 | [Gmail Toolkit](https://gmail.com/) | Email automation and management tools | Free with quota limits |
 | [Google Calendar](https://calendar.google.com/) | Calendar management tools | Free with quota limits |
 | [Jira Toolkit](https://www.atlassian.com/software/jira) | Project management and issue tracking tools | Free with rate limits |
+| [Lead Scorer MCP](https://lead-scorer.com/docs/mcp) | OAuth connector for market monitoring, approved LinkedIn scheduling, prospect scoring, and sales opportunity tracking | Free/Paid |
 | [Linear](https://linear.app/) | Project management tools | Free/Paid |
 | [Office365 Toolkit](https://www.office.com/) | Microsoft Office integration tools | Free with Office365 subscription |
 | [Resend](https://resend.com/) | Email sending service | Free/Paid |

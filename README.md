@@ -71,6 +71,7 @@
 | [Twilio](https://www.twilio.com/) | Communication API tools | Free trial, then pay-as-you-go |
 | [Zendesk](https://www.zendesk.com/) | Customer service tools | Paid |
 | [Zoom](https://zoom.us/) | Video conferencing tools | Free/Paid |
+| [OpenAny](https://openany.si) | B2A gateway: one key and one shared balance for agents to run SEO/keyword research, social data, email finder, token price and image/video generation APIs via MCP (https://mcp.openany.si) or REST | Free catalog/search; pay per call, no subscription |
 
 ## Web Browsing
 

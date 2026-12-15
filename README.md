@@ -50,6 +50,7 @@
 | [Python Tools](https://python.org/) | Tools to write and run Python code | Free |
 | [Riza Code Interpreter](https://riza.io/) | WASM-based isolated environment for code execution | Contact for pricing |
 | [Shell Tools](https://www.gnu.org/software/bash/) | Tools to run shell commands | Free |
+| [TestMu Embody](https://www.testmuai.com/embody/) | Leased macOS, Linux, Android and iOS machines that agents control over MCP | Free plan; paid plans from $9/month |
 | [Vision Tool](https://github.com/crewAIInc/crewAI-tools) | Tool for computer vision tasks | Free |
 
 ## Productivity

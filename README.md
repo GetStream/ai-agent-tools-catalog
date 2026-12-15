@@ -67,6 +67,7 @@
 | [Linear](https://linear.app/) | Project management tools | Free/Paid |
 | [Office365 Toolkit](https://www.office.com/) | Microsoft Office integration tools | Free with Office365 subscription |
 | [Resend](https://resend.com/) | Email sending service | Free/Paid |
+| [SeedTopic](https://seedtopic.com/en/features/reddit-marketing-api) | OpenAPI 3.1 REST API for Reddit marketing workflows: subreddit rule lookup, pre-order validation, immediate/scheduled posting, comment threads, logged-out visibility verification, and daily post impression screenshots | Free/Paid |
 | [Slack Toolkit](https://slack.com/) | Slack workspace interaction tools | Free |
 | [Twilio](https://www.twilio.com/) | Communication API tools | Free trial, then pay-as-you-go |
 | [Zendesk](https://www.zendesk.com/) | Customer service tools | Paid |

@@ -18,6 +18,7 @@
 | [Exa Search](https://exa.ai/) | Search engine fully designed for use by LLMs | 1000 free searches/month |
 | [Google Search](https://www.google.com/) | Traditional Google web search capabilities | Paid |
 | [Google Serper](https://serper.dev/) | Google search API alternative | Free |
+| [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) | Evidence-based 15-language health reference, 5 SKILL.md skills, 16 core clinical calculators (41 web / 37 MCP), and zero-auth Remote MCP (`https://healthvietnam.com/mcp`) | Free |
 | [HackerNews](https://news.ycombinator.com/) | Tools to read Hacker News articles | Free |
 | [Jina Search](https://jina.ai/) | Neural search engine | 1M Response Tokens Free |
 | [JSON Search](https://github.com/crewAIInc/crewAI-tools) | Tool for searching JSON files | Free |

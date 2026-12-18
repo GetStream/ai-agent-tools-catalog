@@ -88,6 +88,7 @@
 | [Scrape Element From Website](https://github.com/crewAIInc/crewAI-tools) | Tool for scraping specific elements | Free |
 | [Scrapegraph](https://github.com/crewAIInc/crewAI-tools) | Graph-based web scraping tool | Free |
 | [Scrapfly](https://github.com/crewAIInc/crewAI-tools) | Web scraping automation tool | Free |
+| [ScrapingRabbit](https://github.com/scrapingrabbit/crewai-scrapingrabbit) | CrewAI tools for public web data: YouTube transcripts and comments, TikTok, Instagram, X, Amazon, Google and SEO data | 1,000 free credits, then paid |
 | [Selenium Scraping](https://github.com/crewAIInc/crewAI-tools) | Selenium-based web scraping tool | Free |
 | [Spider](https://scrapy.org/) | Tools to crawl websites | Free |
 | [Website Tools](https://beautiful-soup-4.readthedocs.io/) | Tools to scrape websites | Free |

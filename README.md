@@ -36,6 +36,7 @@
 | [You.com Search](https://you.com/) | AI-first search engine | Free for 60 days |
 | [YouTube Channel Search](https://github.com/crewAIInc/crewAI-tools) | Tool for searching YouTube channels | Free |
 | [YouTube Video Search](https://github.com/crewAIInc/crewAI-tools) | Tool for searching YouTube videos | Free |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. | Freemium |
 
 ## Code Interpreter
 

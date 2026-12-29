@@ -90,6 +90,7 @@
 | [Scrapfly](https://github.com/crewAIInc/crewAI-tools) | Web scraping automation tool | Free |
 | [Selenium Scraping](https://github.com/crewAIInc/crewAI-tools) | Selenium-based web scraping tool | Free |
 | [Spider](https://scrapy.org/) | Tools to crawl websites | Free |
+| [WebDataEval](https://webdataeval.com/) | Free, open-source 11-vendor AI web scraping & RAG API cost calculator and 1x-75x credit multiplier benchmark ([GitHub](https://github.com/webdataeval/webdataeval-bench)) | Free |
 | [Website Tools](https://beautiful-soup-4.readthedocs.io/) | Tools to scrape websites | Free |
 
 ## Database

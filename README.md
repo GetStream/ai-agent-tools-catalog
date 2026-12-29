@@ -70,6 +70,7 @@
 | [Slack Toolkit](https://slack.com/) | Slack workspace interaction tools | Free |
 | [Twilio](https://www.twilio.com/) | Communication API tools | Free trial, then pay-as-you-go |
 | [Zendesk](https://www.zendesk.com/) | Customer service tools | Paid |
+| [Zipline](https://zipline.fast/docs/mcp) | Tools to read job logs, rerun jobs and check costs on hosted GitHub Actions runners, over remote MCP | 12,000 free vCPU-minutes/month, then $0.001 per vCPU-minute |
 | [Zoom](https://zoom.us/) | Video conferencing tools | Free/Paid |
 
 ## Web Browsing

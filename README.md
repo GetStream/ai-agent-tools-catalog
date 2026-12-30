@@ -57,6 +57,7 @@
 | Tool/Toolkit | Description | Pricing |
 |-------------|-------------|----------|
 | [Cal.com](https://cal.com/) | Tools to interact with Cal.com API | Free/Paid |
+| [ChargebackDesk](https://thechargebackdesk.com/assistants/mcp) | Remote MCP tools to inspect Stripe chargebacks and disputes, gather evidence from your own records, and review responses before the deadline (sent only from the website, by your tap or Autopilot) | Free builder & reason-code library; 15% only if you win (never more than $250/dispute, $0 if you lose) |
 | [CueAPI](https://docs.cueapi.ai) | Scheduling and execution accountability for AI agents. Retries, outcome tracking, alerts. [Open source](https://github.com/cueapi/cueapi-core). | Free/Paid |
 | [Email Tools](https://resend.com/) | Tools to send emails | Free/Paid |
 | [Github Toolkit](https://github.com/) | Tools for interacting with GitHub repositories | Free |

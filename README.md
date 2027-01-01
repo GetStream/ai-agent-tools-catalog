@@ -56,6 +56,7 @@
 
 | Tool/Toolkit | Description | Pricing |
 |-------------|-------------|----------|
+| [A1 Lane](https://docs.a1lane.ai/mcp/overview) | Remote MCP server (Streamable HTTP, OAuth 2.1 + PKCE) to draft, schedule, and publish social posts and videos across 12 platforms, plus 7 community connectors, with per-destination delivery receipts | Free 30-day trial (no card), then paid plans |
 | [Cal.com](https://cal.com/) | Tools to interact with Cal.com API | Free/Paid |
 | [CueAPI](https://docs.cueapi.ai) | Scheduling and execution accountability for AI agents. Retries, outcome tracking, alerts. [Open source](https://github.com/cueapi/cueapi-core). | Free/Paid |
 | [Email Tools](https://resend.com/) | Tools to send emails | Free/Paid |
